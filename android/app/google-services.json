@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075468943751",
+    "project_id": "final-exam-app-d028e",
+    "storage_bucket": "final-exam-app-d028e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075468943751:android:ce1ffcd378b7bf7b65d322",
+        "android_client_info": {
+          "package_name": "com.example.final_exam_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQs6vejq7lY3dZPiBSa4qFvsJPIPQZTag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
